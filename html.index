@@ -1,0 +1,126 @@
+export default function AnniversaryWebsite() {
+  return (
+    <div className="min-h-screen bg-black text-white overflow-hidden relative font-sans">
+      {/* Background Glow */}
+      <div className="absolute inset-0 bg-gradient-to-br from-pink-900/30 via-black to-purple-900/30"></div>
+
+      {/* Floating Hearts */}
+      <div className="absolute inset-0 overflow-hidden">
+        {[...Array(20)].map((_, i) => (
+          <div
+            key={i}
+            className="absolute text-pink-500 animate-pulse"
+            style={{
+              left: `${Math.random() * 100}%`,
+              top: `${Math.random() * 100}%`,
+              fontSize: `${Math.random() * 20 + 10}px`,
+              opacity: 0.4,
+            }}
+          >
+            ❤
+          </div>
+        ))}
+      </div>
+
+      <div className="relative z-10 flex flex-col items-center justify-center px-6 py-12">
+        {/* Main Card */}
+        <div className="w-full max-w-4xl backdrop-blur-xl bg-white/10 border border-white/20 rounded-[35px] shadow-2xl p-8 md:p-12">
+          
+          {/* Heading */}
+          <div className="text-center mb-10">
+            <h1 className="text-5xl md:text-7xl font-extrabold bg-gradient-to-r from-pink-400 via-red-400 to-purple-400 text-transparent bg-clip-text animate-pulse">
+              3 Months With You ❤️
+            </h1>
+            <p className="mt-5 text-gray-300 text-lg md:text-xl">
+              A little universe made only for Palchin ✨
+            </p>
+          </div>
+
+          {/* Timeline */}
+          <div className="grid md:grid-cols-3 gap-6 mb-12">
+            <div className="bg-pink-500/10 border border-pink-500/30 rounded-3xl p-6 hover:scale-105 transition duration-300">
+              <h2 className="text-2xl font-bold mb-3">First Talk 🌸</h2>
+              <p className="text-gray-300">
+                The moment everything started feeling different.
+              </p>
+            </div>
+
+            <div className="bg-purple-500/10 border border-purple-500/30 rounded-3xl p-6 hover:scale-105 transition duration-300">
+              <h2 className="text-2xl font-bold mb-3">The Comfort 🤍</h2>
+              <p className="text-gray-300">
+                Somehow your presence started becoming my peace.
+              </p>
+            </div>
+
+            <div className="bg-red-500/10 border border-red-500/30 rounded-3xl p-6 hover:scale-105 transition duration-300">
+              <h2 className="text-2xl font-bold mb-3">3rd Month ✨</h2>
+              <p className="text-gray-300">
+                And now... here we are making memories together.
+              </p>
+            </div>
+          </div>
+
+          {/* Letter Section */}
+          <div className="relative">
+            <div className="absolute -inset-1 bg-gradient-to-r from-pink-500 via-red-500 to-purple-500 rounded-[35px] blur opacity-40"></div>
+
+            <div className="relative bg-black/70 rounded-[35px] p-8 md:p-10 border border-white/10">
+              <h2 className="text-4xl font-bold text-center mb-8 text-pink-400">
+                A Letter For You 💌
+              </h2>
+
+              <div className="space-y-6 text-lg leading-9 text-gray-200">
+                <p>
+                  Dear Palchin,
+                </p>
+
+                <p>
+                  Honestly, I never thought someone’s presence could become this special so quickly. But these 3 months with you felt different in the most beautiful way possible.
+                </p>
+
+                <p>
+                  Your smile, your voice, your little habits, your mood swings, your random talks… everything slowly became a part of my daily happiness.
+                </p>
+
+                <p>
+                  There are so many people in this world, but somehow my heart still finds comfort only in you.
+                </p>
+
+                <p>
+                  Maybe 3 months sounds small for the world… but for me, these months created memories I’ll never forget.
+                </p>
+
+                <p>
+                  Thank you for staying, understanding, caring, and making life feel softer.
+                </p>
+
+                <p>
+                  I don’t know what the future holds… but I know one thing for sure:
+                </p>
+
+                <p className="text-pink-400 text-2xl font-bold text-center">
+                  “Every moment with you feels worth remembering.”
+                </p>
+
+                <p>
+                  Happy 3rd Month Anniversary ❤️
+                </p>
+
+                <p>
+                  — Yours
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Bottom Section */}
+          <div className="mt-12 text-center">
+            <div className="inline-block px-8 py-4 rounded-full bg-gradient-to-r from-pink-500 to-red-500 text-white text-xl font-bold shadow-lg hover:scale-105 transition duration-300">
+              Forever Starts With Small Moments ✨
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
